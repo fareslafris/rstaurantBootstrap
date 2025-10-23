@@ -1,0 +1,221 @@
+/* -----------------------------
+   VARIABLES GLOBALES
+------------------------------ */
+:root {
+    --primary-color: #d35400;     /* Orange tunisien chaud */
+    --secondary-color: #f39c12;   /* Doré */
+    --dark-color: #212529;        /* Couleur sombre du fond */
+    --light-color: #f8f9fa;       /* Couleur claire */
+    --transition: all 0.3s ease;
+    --font-family: 'Poppins', sans-serif;
+}
+
+/* -----------------------------
+   RÉGLAGES DE BASE
+------------------------------ */
+body {
+    font-family: var(--font-family);
+    color: #333;
+    background-color: var(--light-color);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+h1, h2, h3, h4, h5 {
+    font-weight: 600;
+}
+
+a {
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+/* -----------------------------
+   NAVBAR
+------------------------------ */
+.navbar {
+    background-color: var(--dark-color) !important;
+    transition: var(--transition);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--secondary-color) !important;
+}
+
+.nav-link {
+    color: #fff !important;
+    margin-left: 15px;
+}
+
+.nav-link:hover {
+    color: var(--secondary-color) !important;
+}
+
+/* -----------------------------
+   SECTION HÉROS
+------------------------------ */
+.hero {
+    background: 
+        linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+    height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+    padding: 0 15px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    letter-spacing: 1px;
+}
+
+.hero p {
+    font-size: 1.25rem;
+    margin-top: 10px;
+}
+
+.hero .btn {
+    margin-top: 20px;
+    background-color: var(--primary-color);
+    border: none;
+    transition: var(--transition);
+}
+
+.hero .btn:hover {
+    background-color: var(--secondary-color);
+    transform: scale(1.05);
+}
+
+/* -----------------------------
+   SECTION MENU
+------------------------------ */
+#menu {
+    background-color: #fff;
+}
+
+#menu h2 {
+    color: var(--primary-color);
+}
+/* -----------------------------
+   SECTION MENU — CARTES UNIFORMES
+------------------------------ */
+.card {
+    border: none;
+    transition: var(--transition);
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-img-top {
+    height: 220px;              /* Hauteur fixe des images */
+    object-fit: cover;          /* Recadre l’image sans la déformer */
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+}
+
+.card-body {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.card-title {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.card-text {
+    flex-grow: 1;               /* Étire la description pour équilibrer la hauteur */
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+
+/* -----------------------------
+   SECTION À PROPOS
+------------------------------ */
+#about {
+    background-color: var(--light-color);
+}
+
+#about h2 {
+    color: var(--primary-color);
+}
+
+#about p {
+    font-size: 1.1rem;
+    text-align: justify;
+}
+
+/* -----------------------------
+   SECTION CONTACT
+------------------------------ */
+#contact h2 {
+    color: var(--primary-color);
+}
+
+form .form-control {
+    border-radius: 8px;
+    box-shadow: none;
+    border: 1px solid #ddd;
+    transition: var(--transition);
+}
+
+form .form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 6px rgba(211, 84, 0, 0.3);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border: none;
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+}
+
+/* -----------------------------
+   FOOTER
+------------------------------ */
+footer {
+    background-color: var(--dark-color);
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+footer a {
+    color: #fff;
+    transition: var(--transition);
+}
+
+footer a:hover {
+    color: var(--secondary-color);
+}
+
+/* -----------------------------
+   RÉACTIVITÉ (RESPONSIVE)
+------------------------------ */
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    .hero p {
+        font-size: 1rem;
+    }
+}
